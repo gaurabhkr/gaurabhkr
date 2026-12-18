@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.gif" alt="Gaurabh banner" style="height: 200px; width: 1200px; max-width: 100%; border-radius: 15px;" />
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmhvNGkzb3NpbGE0emVtMWM3enJ3cHRueWFlOTVyMTkwbHA1Y2Z2ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/OJaisp8H2yQ8g/giphy.gif" alt="Gaurabh banner" style="height: 200px; width: 1200px; max-width: 100%; border-radius: 15px;" />
 </p>
 
-## Hey ðŸ‘‹, I'm Gaurabh !ðŸ‘¾
+## Hey 👋, I'm Gaurabh !👾
 
 <div align="center">
-  <img src="assets/hey.gif" alt="Hey wave" width="220" style="max-width: 100%; height: auto; border-radius: 15px;" />
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3BhaDNxbjBwMTdjZHR6bzYxbnhjMHdqdmJiZ3JpaHQ0N3k0ZXJxaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3kp329GTBUhYz05v7c/giphy.gif" alt="Hey wave" width="220" style="max-width: 100%; height: auto; border-radius: 15px;" />
 </div>
 
 <br>
@@ -39,42 +39,42 @@
 </p>
 
 
-## ðŸ§‘â€ðŸ’» Glad to see you here!
+## 🧑‍💻 Glad to see you here!
 
-I'm a final-year Computer Science student and backend developer who enjoys **designing systems that are light yet powerful â€” distributed yet synchronized**. My main lane is **Java / Spring Boot**, and I've spent the last year building applications on top of **LLMs**: multi-agent orchestrators, real-time speech analytics, and AI-assisted tools that feel alive.
+I'm a final-year Computer Science student and backend developer who enjoys **designing systems that are light yet powerful — distributed yet synchronized**. My main lane is **Java / Spring Boot**, and I've spent the last year building applications on top of **LLMs**: multi-agent orchestrators, real-time speech analytics, and AI-assisted tools that feel alive.
 
-I'm equally curious about **cybersecurity** â€” I built **Vanish-Vault**, a self-destructing secure-storage concept, out of that interest, and I like building systems where security is designed in, not bolted on.
+I'm equally curious about **cybersecurity** — I built **Vanish-Vault**, a self-destructing secure-storage concept, out of that interest, and I like building systems where security is designed in, not bolted on.
 
-I'm equally excited about **GenAI & Spring AI** â€” I've built **LLM Meta-Agent** and **Convlytics-LLM** on top of the Spring AI ecosystem, and I like engineering backends where multiple specialized models coordinate to produce smarter, more useful responses.
+I'm equally excited about **GenAI & Spring AI** — I've built **LLM Meta-Agent** and **Convlytics-LLM** on top of the Spring AI ecosystem, and I like engineering backends where multiple specialized models coordinate to produce smarter, more useful responses.
 
-<img src="assets/divider.gif" alt="divider" style="height: 300px; width: 1200px; max-width: 100%; border-radius: 15px;" />
+<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWVoZmkwOThmbTk3aWs2amFqcmN2ZTVzY3h5bnhzc2N5cHY4OWhjNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YgUYLF8LZhiy064gmg/giphy.gif" alt="divider" style="height: 300px; width: 1200px; max-width: 100%; border-radius: 15px;" />
 
 
-## ðŸš€ What I'm building
+## 🚀 What I'm building
 
-**ðŸ§  [LLM Meta-Agent](https://github.com/gaurabhkr/LLM_Meta-Agent)** â€” a multi-agent engine that fires two specialist models in parallel and fuses their answers through Nvidia Nemotron. JWT-secured, terminal-styled console, streaming responses. â†’ [Live demo](https://llm-meta-agent.onrender.com/)
+**🧠 [LLM Meta-Agent](https://github.com/gaurabhkr/LLM_Meta-Agent)** — a multi-agent engine that fires two specialist models in parallel and fuses their answers through Nvidia Nemotron. JWT-secured, terminal-styled console, streaming responses. → [Live demo](https://llm-meta-agent.onrender.com/)
 
-**ðŸŽ™ï¸ [Convlytics-LLM](https://github.com/gaurabhkr/Convlytics-LLM)** â€” a real-time AI interview coach with Deepgram speech recognition, word-level pronunciation scoring, and dual-LLM feedback. â†’ [Live demo](https://convlytics-llm.onrender.com/)
+**🎙️ [Convlytics-LLM](https://github.com/gaurabhkr/Convlytics-LLM)** — a real-time AI interview coach with Deepgram speech recognition, word-level pronunciation scoring, and dual-LLM feedback. → [Live demo](https://convlytics-llm.onrender.com/)
 
-**ðŸ” [Vanish-Vault](https://github.com/gaurabhkr/Vanish-Vault)** â€” a self-destructing / secure-storage concept that leans into my cybersecurity interest: data that cleans up after itself. â†’ [Live demo](https://vanishvault-bgi4.onrender.com/)
+**🔐 [Vanish-Vault](https://github.com/gaurabhkr/Vanish-Vault)** — a self-destructing / secure-storage concept that leans into my cybersecurity interest: data that cleans up after itself. → [Live demo](https://vanishvault-bgi4.onrender.com/)
 
 <details>
-<summary>ðŸ“¦ All repositories</summary>
+<summary>📦 All repositories</summary>
 
 | Repository | What it is | Stack |
 | --- | --- | --- |
-| [LLM_Meta-Agent](https://github.com/gaurabhkr/LLM_Meta-Agent) | Multi-agent AI system with parallel model synthesis | Java 21 Â· Spring Boot Â· Spring AI Â· JWT Â· Docker |
-| [Convlytics-LLM](https://github.com/gaurabhkr/Convlytics-LLM) | AI interview practice & pronunciation analytics | Java 21 Â· Spring Boot Â· Spring AI Â· Redis Â· Deepgram |
-| [LLMOne](https://github.com/gaurabhkr/LLMOne) | Unified LLM gateway â€” one API, many providers | Java 21 Â· Spring Boot Â· Spring AI Â· React Â· Tailwind Â· Docker |
-| [VocalisLLM](https://github.com/gaurabhkr/VocalisLLM) | Voice-powered AI assistant (STT/TTS) | Java 21 Â· Spring Boot Â· Spring AI Â· Tailwind Â· Web Speech API |
-| [Vanish-Vault](https://github.com/gaurabhkr/Vanish-Vault) | One-time secret sharing, self-destructing links | Java 17 Â· Spring Boot Â· JPA Â· PostgreSQL Â· Thymeleaf Â· Bootstrap Â· AES-256-GCM |
-| [E-Commerce](https://github.com/gaurabhkr/E-Commerce) | Full-stack e-commerce app (NSDC HCL internship) | Java Â· Spring Boot Â· Spring MVC Â· Spring Data JPA Â· JSP Â· PostgreSQL |
-| [Cloud-Credential-Storage](https://github.com/gaurabhkr/Cloud-Credential-Storage) | Secure credential vault with JWT + Bcrypt | Java Â· Spring Boot Â· Spring Security Â· JWT Â· Spring Data JPA Â· PostgreSQL |
+| [LLM_Meta-Agent](https://github.com/gaurabhkr/LLM_Meta-Agent) | Multi-agent AI system with parallel model synthesis | Java 21 · Spring Boot · Spring AI · JWT · Docker |
+| [Convlytics-LLM](https://github.com/gaurabhkr/Convlytics-LLM) | AI interview practice & pronunciation analytics | Java 21 · Spring Boot · Spring AI · Redis · Deepgram |
+| [LLMOne](https://github.com/gaurabhkr/LLMOne) | Unified LLM gateway — one API, many providers | Java 21 · Spring Boot · Spring AI · React · Tailwind · Docker |
+| [VocalisLLM](https://github.com/gaurabhkr/VocalisLLM) | Voice-powered AI assistant (STT/TTS) | Java 21 · Spring Boot · Spring AI · Tailwind · Web Speech API |
+| [Vanish-Vault](https://github.com/gaurabhkr/Vanish-Vault) | One-time secret sharing, self-destructing links | Java 17 · Spring Boot · JPA · PostgreSQL · Thymeleaf · Bootstrap · AES-256-GCM |
+| [E-Commerce](https://github.com/gaurabhkr/E-Commerce) | Full-stack e-commerce app (NSDC HCL internship) | Java · Spring Boot · Spring MVC · Spring Data JPA · JSP · PostgreSQL |
+| [Cloud-Credential-Storage](https://github.com/gaurabhkr/Cloud-Credential-Storage) | Secure credential vault with JWT + Bcrypt | Java · Spring Boot · Spring Security · JWT · Spring Data JPA · PostgreSQL |
 
 </details>
 
 
-## ðŸ› ï¸ Full Stack
+## 🛠️ Full Stack
 
 | Layer | What I use |
 | --- | --- |
@@ -87,7 +87,7 @@ I'm equally excited about **GenAI & Spring AI** â€” I've built **LLM Meta-A
 | **Cybersecurity** | Zero-trust concepts, JWT auth, secure session handling, threat monitoring |
 
 
-## ðŸ› ï¸ Languages and Tools
+## 🛠️ Languages and Tools
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c" height="48" alt="c logo" />
@@ -128,12 +128,12 @@ I'm equally excited about **GenAI & Spring AI** â€” I've built **LLM Meta-A
 </div>
 
 
-## ðŸ“Š GitHub stats
+## 📊 GitHub stats
 
 <img src="https://github-readme-stats.vercel.app/api?username=gaurabhkr&show_icons=true&count_private=true&hide_border=true" alt="Gaurabh's GitHub stats" width="400" />&nbsp;&nbsp;<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaurabhkr&hide_border=true&layout=compact" alt="Top languages" width="330" />
 
 
-## âš¡ Currently
+## ⚡ Currently
 
 <table>
   <tr>
@@ -147,14 +147,14 @@ I'm equally excited about **GenAI & Spring AI** â€” I've built **LLM Meta-A
     </td>
     <td valign="middle" width="50%" style="padding: 6px;">
       <p align="center">
-        <img src="assets/coding.gif" alt="coding gif" style="width: 100%; height: auto; border-radius: 15px;" />
+        <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExam5naXpnaWNjbmg4eDU5YzRjaXc4b2lqMGl1bGc5dTNteW54cTM4ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/IffLnwlgZNgAQlVFT1/giphy.gif" alt="coding gif" style="width: 100%; height: auto; border-radius: 15px;" />
       </p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="assets/footer.gif" alt="footer gif" style="height: 250px; width: 1200px; max-width: 100%; border-radius: 15px;" />
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExczQybnljMjdtdDVrcm81MmtyanViaHplODdiOGtlbjVkZDVwZzJoMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UnJGadtuhAALncLGlV/giphy.gif" alt="footer gif" style="height: 250px; width: 1200px; max-width: 100%; border-radius: 15px;" />
 </p>
 
 <p align="center">
@@ -163,6 +163,6 @@ I'm equally excited about **GenAI & Spring AI** â€” I've built **LLM Meta-A
 
 <div align="center">
 
-*If something here interests you â€” let's build together. Open an issue, send a PR, or just say hi ðŸ‘‹*
+*If something here interests you — let's build together. Open an issue, send a PR, or just say hi 👋*
 
 </div>
